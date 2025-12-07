@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administración de Contactos</title>
+    </head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Panel de Administración</h1>
+            <p>Aquí se listan los formularios de contacto recibidos.</p>
+            <button id="logoutBtn" class="btn-logout">Cerrar Sesión</button>
+        </header>
+        
+        <div id="loadingMessage">Cargando contactos...</div>
+        <div id="errorMessage" style="color: red; display: none;"></div>
+
+        <table id="contactosTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Correo</th>
+                    <th>Asunto</th>
+                    <th>Mensaje</th>
+                    <th>Categoría</th>
+                    <th>Recibido</th>
+                    <th>Acción (Leído)</th>
+                </tr>
+            </thead>
+            <tbody id="contactosBody">
+                </tbody>
+        </table>
+    </div>
+
+    <script src="dashboard.js"></script> 
+</body>
+</html>
